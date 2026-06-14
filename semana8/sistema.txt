@@ -1,0 +1,7 @@
+Análisis de comandos ejecutados:
+
+1. El comando 'uname -a' muestra la información completa del sistema operativo y del núcleo (kernel) de Linux, incluyendo el nombre del host, la versión del kernel, la arquitectura del procesador (por ejemplo, x86_64) y la fecha de compilación.
+2. El comando 'whoami' muestra el nombre del usuario actual que tiene la sesión activa en la terminal y que está ejecutando los comandos.
+
+Importancia en la administración de servidores:
+Conocer la información del sistema es crítico al administrar un servidor porque permite verificar si la arquitectura y la versión del kernel son compatibles con el software o las dependencias que se planean instalar. Además, ayuda a identificar vulnerabilidades específicas del kernel para aplicar los parches de seguridad correctos. Por su parte, saber qué usuario se es en cada momento evita cometer errores graves de permisos, garantizando que las tareas administrativas se ejecuten bajo el rol adecuado (usuario estándar o root).

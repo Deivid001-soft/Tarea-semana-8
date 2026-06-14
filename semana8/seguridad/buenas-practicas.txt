@@ -1,0 +1,3 @@
+1. Proteger contraseñas mediante el uso de gestores de credenciales y autenticación de dos factores (2FA).
+2. No compartir credenciales ni claves privadas a través de canales de comunicación inseguros o abiertos.
+3. Mantener el software, sistema operativo y dependencias completamente actualizados para mitigar vulnerabilidades conocidas.
